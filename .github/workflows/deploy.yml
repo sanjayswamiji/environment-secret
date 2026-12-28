@@ -3,7 +3,7 @@ name: Deployment
 on: push
 
 env:
-  MONGODB_DB_NAME: cluster0
+  MONGODB_DB_NAME: Cluster0
 
 jobs:
   test:
