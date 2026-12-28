@@ -9,9 +9,9 @@ jobs:
   test:
     runs-on: ubuntu-latest
     env:
-      MONGODB_CLUSTER_ADDRESS: mongodb.w8wyjyx.mongodb.net
+      MONGODB_CLUSTER_ADDRESS: mongodb.i8e0uxn.mongodb.net
       MONGODB_USERNAME: user1
-      MONGODB_PASSWORD: mPHZheM2pfMQ27fA
+      MONGODB_PASSWORD: wsfYGjcwDd1h2n7x
       PORT: 8080
     steps:
       - name: Get Code
