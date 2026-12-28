@@ -1,18 +1,16 @@
 name: Deployment
-on:
-  push:
-    branches:
-      - main
-      - dev
+on: push
+      
 env:
   MONGODB_DB_NAME: mongodb
 jobs:
   test:
     runs-on: ubuntu-latest
     env:
-      MONGODB_DB_NAME: mongodb
+      MONGODB_CLUSTER_ADDRESS: cluster0.9o0wzqy.mongodb.net
       MONGODB_USERNAME: user1
-      MONGODB_PASSWORD: Sanjay@123
+      MONGODB_PASSWORD: sbZVIqrDE1qX2nm8
+      PORT: 8080
     steps:
       - name: Get Code
         uses: actions/checkout@v3
