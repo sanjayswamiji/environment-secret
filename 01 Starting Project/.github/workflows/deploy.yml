@@ -4,10 +4,15 @@ on:
     branches:
       - main
       - dev
+env:
+  MONGODB_DB_NAME: mongodb
 jobs:
   test:
-    environment: testing
     runs-on: ubuntu-latest
+    env:
+      MONGODB_DB_NAME: mongodb
+      MONGODB_USERNAME: user1
+      MONGODB_PASSWORD: Sanjay@123
     steps:
       - name: Get Code
         uses: actions/checkout@v3
